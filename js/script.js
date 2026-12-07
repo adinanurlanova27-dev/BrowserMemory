@@ -1,7 +1,7 @@
 // Storage key constant
 const STORAGE_KEY = "skincareStepData";
 
-// DOM Elements (available immediately because of the `defer` attribute)
+// DOM Elements (available immediately due to the `defer` attribute)
 const productInput = document.getElementById("product-input");
 const stepInput = document.getElementById("step-input");
 const saveBtn = document.getElementById("save-btn");
